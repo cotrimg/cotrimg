@@ -1,54 +1,67 @@
-# 👋 Olá, eu sou Guilherme Cotrim
-
-💼 Desenvolvedor Front-End | Analista de Dados | Power BI Developer
-
-Profissional com experiência em Logística e Análise de Dados, graduado em **Análise e Desenvolvimento de Sistemas (ADS)**.
-
-Atuo no desenvolvimento de soluções utilizando Power BI, Excel, Power Query, Python e tecnologias Web, transformando dados em informações estratégicas para tomada de decisão.
-
-Tenho conhecimento em desenvolvimento Front-End utilizando React, JavaScript, HTML e CSS, além de experiência em automação de processos, modelagem de dados e construção de dashboards corporativos.
-
----
-
-## 🚀 Tecnologias e Ferramentas
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,mysql,github,vscode" />
+# Guilherme Cotrim
+
+### Desenvolvedor Front-End | Analista de Dados
+
+Desenvolvo dashboards, aplicações web e soluções orientadas a dados.
+
+https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white](LINK_DO_LINKEDIN)
+https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white](https://github.com/cotring)
+https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white](mailto:SEU_EMAIL)
 
 </div>
 
 ---
 
-## 📊 Business Intelligence
+## Sobre mim
 
-<div align="center">
+Sou formado em **Análise e Desenvolvimento de Sistemas** e tenho experiência na criação de soluções para análise de dados, automação de processos e desenvolvimento web.
 
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-<img src="https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" />
+Utilizo **Power BI, Python e SQL** para transformar dados em informações úteis, além de desenvolver interfaces e aplicações com **HTML, CSS, JavaScript, React e Vue.js**.
 
-</div>
+Atualmente, concentro meus estudos e projetos em:
 
----
-
-## 🌐 Desenvolvimento Web
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs" />
-
-</div>
+- Desenvolvimento de dashboards e indicadores
+- Tratamento e modelagem de dados
+- Automação de processos com Python
+- Desenvolvimento de aplicações web
+- Criação de interfaces responsivas
+- Integração entre sistemas e bases de dados
 
 ---
 
-## 📈 Estatísticas GitHub
+## Tecnologias
 
-<div align="center">
+### Dados e Business Intelligence
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight"/>
+<p>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=000000" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight"/>
+### Desenvolvimento Web
 
-</div>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D" />
+</p>
+
+### Versionamento e ferramentas
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+</p>
+
+---
+
+## Áreas de atuação
+
+```text
+Business Intelligence  •  Análise de Dados  •  Automação
+Desenvolvimento Web     •  Front-End         •  Dashboards
